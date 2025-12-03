@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports 
+              http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+              name="reporte_usuarios" pageWidth="842" pageHeight="595" orientation="Landscape"
+              leftMargin="30" rightMargin="30" topMargin="20" bottomMargin="20">
+
+    <field name="id" class="java.lang.Long"/>
+    <field name="nombre" class="java.lang.String"/>
+    <field name="email" class="java.lang.String"/>
+    <field name="telefono" class="java.lang.String"/>
+    <field name="fechaRegistro" class="java.sql.Timestamp"/>
+
+    <title>
+        <band height="80">
+            <staticText>
+                <reportElement x="0" y="10" width="782" height="60"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font size="28" isBold="true" fontName="DejaVu Sans"/>
+                </textElement>
+                <text><![CDATA[REPORTE DE USUARIOS]]></text>
+            </staticText>
+            <textField pattern="dd/MM/yyyy HH:mm:ss">
+                <reportElement x="600" y="50" width="180" height="20"/>
+                <textElement textAlignment="Right"/>
+                <textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+            </textField>
+        </band>
+    </title>
+
+    <columnHeader>
+        <band height="40">
+            <staticText>
+                <reportElement x="0" y="0" width="60" height="40" backcolor="#0d6efd" forecolor="#FFFFFF"/>
+                <box padding="8"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[ID]]></text>
+            </staticText>
+            <staticText>
+                <reportElement x="60" y="0" width="200" height="40" backcolor="#0d6efd" forecolor="#FFFFFF"/>
+                <box padding="8"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[NOMBRE]]></text>
+            </staticText>
+            <staticText>
+                <reportElement x="260" y="0" width="250" height="40" backcolor="#0d6efd" forecolor="#FFFFFF"/>
+                <box padding="8"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[EMAIL]]></text>
+            </staticText>
+            <staticText>
+                <reportElement x="510" y="0" width="130" height="40" backcolor="#0d6efd" forecolor="#FFFFFF"/>
+                <box padding="8"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[TELÉFONO]]></text>
+            </staticText>
+            <staticText>
+                <reportElement x="640" y="0" width="142" height="40" backcolor="#0d6efd" forecolor="#FFFFFF"/>
+                <box padding="8"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[FECHA REGISTRO]]></text>
+            </staticText>
+        </band>
+    </columnHeader>
+
+    <detail>
+        <band height="35">
+            <textField>
+                <reportElement x="0" y="0" width="60" height="35"/>
+                <box padding="5"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="60" y="0" width="200" height="35"/>
+                <box padding="5"/>
+                <textFieldExpression><![CDATA[$F{nombre}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="260" y="0" width="250" height="35"/>
+                <box padding="5"/>
+                <textFieldExpression><![CDATA[$F{email}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="510" y="0" width="130" height="35"/>
+                <box padding="5"/>
+                <textElement textAlignment="Center"/>
+                <textFieldExpression><![CDATA[$F{telefono} != null ? $F{telefono} : "—"]]></textFieldExpression>
+            </textField>
+            <textField pattern="dd/MM/yyyy HH:mm">
+                <reportElement x="640" y="0" width="142" height="35"/>
+                <box padding="5"/>
+                <textElement textAlignment="Center"/>
+                <textFieldExpression><![CDATA[$F{fechaRegistro}]]></textFieldExpression>
+            </textField>
+        </band>
+    </detail>
+
+    <summary>
+        <band height="50">
+            <staticText>
+                <reportElement x="0" y="10" width="782" height="30"/>
+                <textElement textAlignment="Center">
+                    <font size="16" isBold="true"/>
+                </textElement>
+                <text><![CDATA[Total de usuarios: $V{REPORT_COUNT}]]></text>
+            </staticText>
+        </band>
+    </summary>
+</jasperReport>

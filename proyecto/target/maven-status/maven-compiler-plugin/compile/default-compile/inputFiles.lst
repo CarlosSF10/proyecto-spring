@@ -1,0 +1,17 @@
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\ApplicationConfig.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\config\WebConfig.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Controller\AuthController.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Controller\UsuarioController.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\DataInitializer.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Entity\Promocion.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Entity\Proveedor.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Entity\Role.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Entity\User.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Entity\Usuario.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\ProyectoApplication.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Repository\RoleRepository.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Repository\UserRepository.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\Repository\UsuarioRepository.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\security\JwtAuthenticationFilter.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\security\JwtService.java
+C:\Users\carlo\Downloads\proyecto\proyecto\src\main\java\com\app\proyecto\security\SecurityConfig.java
